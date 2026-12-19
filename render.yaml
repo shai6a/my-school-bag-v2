@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: my-school-bag
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
